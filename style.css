@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background: rgba(255, 192, 203, 0.551);
+}
+.header{
+    width: 100%;
+    height: 70px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background:  rgba(135, 207, 235, 0.396);
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+.header .links{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 35px;
+}
+.header .links a{
+    text-decoration: none;
+    color: black;
+    font-weight: 520;
+}
+.header .links button{
+    padding: 8px 26px;
+    background:rgba(135, 207, 235, 0.585);
+    color: black;
+    font-weight: 520;
+    border: 2px solid black;
+    border-radius: 5%;
+}
+.container{
+    width:100%;
+    height:100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px 4px 5px gray;
+    background: whitesmoke;
+}
+.container .card{
+    width:250px;
+    height: 250px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 0 15px;
+    box-shadow: 5px 5px 7px gray;
+}
+.container .card img{
+    width:150px;
+    height: 150px;
+    cursor: pointer;
+    border-radius: 15px;
+}
+.container .card:hover{
+    scale: 04s;
+}
+
